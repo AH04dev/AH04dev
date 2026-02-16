@@ -1,4 +1,12 @@
-Tech Stack
+# Hi there 👋 I'm Ali
+
+💻 Full-Stack Developer  
+🚀 Passionate about building web apps & tools  
+📚 Always learning & improving  
+
+
+
+## 🚀 Tech Stack
 
 ![Next.js](https://img.shields.io/badge/-Next.js-000?&logo=next.js)
 ![React](https://img.shields.io/badge/-React-000?&logo=react)
@@ -12,3 +20,4 @@ Tech Stack
 ![MongoDB](https://img.shields.io/badge/-MongoDB-000?&logo=mongodb)
 ![Git](https://img.shields.io/badge/-Git-000?&logo=git)
 ![Docker](https://img.shields.io/badge/-Docker-000?&logo=docker)
+
