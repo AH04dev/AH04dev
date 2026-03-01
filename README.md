@@ -1,7 +1,7 @@
 # Hi there 👋 I'm Ali
 
-💻 Full-Stack Developer  
-🚀 Passionate about building web apps & tools  
+💻 Full Stack Developer  
+🚀 Passionate about building apps & tools  
 📚 Always learning & improving  
 
 
